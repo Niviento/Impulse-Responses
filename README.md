@@ -14,6 +14,14 @@ The resulting audio signal, including spatial reflections and reverberation, is 
 
 The impulse responses can then be used in convolution reverb plugins.
 
+## Technical specifications
+
+- 86 impulse responses
+- 48 kHz sample rate
+- 32-bit IEEE floating-point WAV
+- Stereo
+- Embedded cover artwork
+
 ### IR's in Ableton (don't forget to turn the volume on):
 
 https://github.com/user-attachments/assets/b5aeca96-8c96-4d60-8f80-18a42b3f610e
@@ -22,14 +30,7 @@ ACE has not been publicly released yet, but here is a screenshot of the applicat
 
 <img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/b5509958-e8b3-4a79-98b7-9ea1f45c3ae9" />
 
-
-## Technical specifications
-
-- 86 impulse responses
-- 48 kHz sample rate
-- 32-bit IEEE floating-point WAV
-- Stereo
-- Embedded cover artwork
+---
 
 ## Acoustic analysis
 
